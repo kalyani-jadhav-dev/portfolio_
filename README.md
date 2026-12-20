@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Kalyani Pandit Jadhav**, a Computer Engineering student and Java Full Stack Developer. It presents her skills, experience, projects, achievements, education and contact details in a single responsive page.
 
-**Live site:** https://kalyani-jadhav-dev.github.io
+**Live site:** https://portfolio-lbxj.vercel.app/
 
 ## Highlights
 
