@@ -1,64 +1,72 @@
-# Kalyani Jadhav — Portfolio
+# Kalyani Jadhav | Portfolio
 
-Personal portfolio website of **Kalyani Pandit Jadhav** — Java Full Stack Developer | AI Enthusiast | Open Source Contributor.
+Personal portfolio website of **Kalyani Pandit Jadhav**, a Computer Engineering student and Java Full Stack Developer. It presents her skills, experience, projects, achievements, education and contact details in a single responsive page.
 
-🔗 **Live Demo:** https://portfolio-lbxj.vercel.app/
+**Live site:** https://kalyani-jadhav-dev.github.io
 
----
+## Highlights
 
-## About
+- Hero section with a typing role line, animated background and a round profile photo with a rotating ring
+- Counters, scroll-reveal animations, hover effects and a scroll progress bar
+- Sections for Skills, Experience, Projects, Achievements, Education and Contact
+- Featured project with a live demo link: **MediQueue** (deployed on Render)
+- Fully responsive for mobile, tablet and desktop
+- Automatic light and dark theme based on the visitor's device settings
+- Respects the "reduce motion" accessibility setting
+- Single file: HTML, CSS and JavaScript with the photo embedded, no build step and no dependencies
 
-A single-page developer portfolio showcasing my projects, technical skills, open-source contributions, and experience — built as a lightweight static site with plain HTML, CSS, and JavaScript (no frameworks, no build step).
+## Featured Projects
 
-## Sections
+| Project | Stack | Link |
+| --- | --- | --- |
+| MediQueue – Smart Hospital Queue Management | Java, Spring Boot, MySQL, Render | [Live demo](https://mediqueue-1-intj.onrender.com) |
+| SchemeSetu – Government Scheme Assistant | Spring Boot, Gemini API | – |
+| AgriAssist AI Chatbot (Flowzint Hackathon) | Java, Spring Boot, AI | – |
 
-- **Hero** — Introduction and quick links (résumé, GitHub, email)
-- **Technical Skills** — Languages, frameworks, databases, and tools
-- **Featured Projects** — AgriAssist (AI crop price prediction), Student Management System, Water Tank Level Automation
-- **Journey** — Open source contributions (GSSoC), hackathons, internship, and education timeline
-- **Certifications** — Microsoft AI-900, NASA Open Science 101, Google AI, and more
-- **Contact** — Email, phone, and social links
+## Tech Used
 
-## Tech Stack
+- HTML5 and CSS3 (custom properties, grid, flexbox, keyframe animations)
+- Vanilla JavaScript (IntersectionObserver, requestAnimationFrame)
+- Google Fonts: Bricolage Grotesque and Source Sans 3
 
-- HTML5, CSS3, vanilla JavaScript
-- Google Fonts: Fraunces (display) + IBM Plex Sans / IBM Plex Mono (body/labels)
-- No build tools, no dependencies — deploys as-is
+## Project Structure
+
+```
+.
+├── index.html   # the complete portfolio (rename from kalyani-portfolio.html)
+└── README.md
+```
 
 ## Run Locally
 
-Just open `index.html` directly in a browser, or serve it locally:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/kalyani-jadhav-dev/kalyani-jadhav-dev.github.io.git
+   ```
+2. Open the folder in VS Code.
+3. Open `index.html` in a browser, or use the Live Server extension for auto-reload.
 
-```bash
-npx serve .
-```
+No installation is needed. An internet connection is only required to load the Google Fonts.
 
-Then visit `http://localhost:3000`.
+## Deploy on GitHub Pages
 
-## Deployment
+1. Create a repository named `kalyani-jadhav-dev.github.io`.
+2. Upload `index.html` and `README.md` to the `main` branch.
+3. Go to **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+4. After a minute the site is available at `https://kalyani-jadhav-dev.github.io`.
 
-This is a static site with zero build steps. It can be deployed on any static hosting platform:
+## Customize
 
-- **Vercel** — Import the repo, set Framework Preset to "Other", deploy
-- **Netlify** — Drag-and-drop the folder at [netlify.com/drop](https://app.netlify.com/drop), or connect via GitHub
-- **Render** — Create a Static Site, leave Build Command empty, set Publish Directory to `.`
-- **GitHub Pages** — Enable Pages in repo Settings → source: `main` branch, root
-
-## Featured Project: AgriAssist
-
-My flagship project linked from this portfolio — an AI-powered crop price prediction tool for farmers, built with Spring Boot and Google Gemini AI.
-
-- **Live app:** [https://price-prediction-5.onrender.com](https://price-prediction-5.onrender.com)
-- **Source:** [github.com/kalyani-jadhav-project/price_prediction](https://github.com/kalyani-jadhav-project/price_prediction)
+- **Text and links:** open `index.html` and search (`Ctrl + F`) for the text you want to change, such as a project title or a link.
+- **Colors:** edit the CSS variables at the top of the `<style>` block (`--accent`, `--navy`, `--bg`, and so on).
+- **Photo:** the image is stored as a base64 string in the `<img src="data:image/jpeg;base64,...">` tag. To replace it, convert a new photo to base64 or change `src` to a normal file path such as `photo.jpg`.
+- **Typing role line:** edit the `words` array in the script at the bottom of the file.
 
 ## Contact
 
-- **Email:** kalyanijadhav654@gmail.com
-- **Phone:** +91 94054 13812
-- **LinkedIn:** [kalyani-jadhav-42b591389](https://www.linkedin.com/in/kalyani-jadhav-42b591389)
-- **GitHub:** [kalyani-jadhav-project](https://github.com/kalyani-jadhav-project)
-- **LeetCode:** [Kalyani-jadhav1](https://leetcode.com/u/Kalyani-jadhav1/)
-
----
+- Email: kalyanijadhav654@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kalyani-jadhav-42b591389
+- GitHub: https://github.com/kalyani-jadhav-dev
+- LeetCode: https://leetcode.com/u/Kalyani-jadhav1/
 
 © 2026 Kalyani Pandit Jadhav
